@@ -1,0 +1,6 @@
+{
+  "name": "DEHRADUN LIFE: OPEN WORLD",
+  "description": "A playable 3D open-world browser prototype set in Dehradun, Uttarakhand featuring the iconic Ghanta Ghar clock tower and Himalayan foothills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
